@@ -58,7 +58,4 @@ public sealed class GameBoard
     }
 }
 
-namespace TTTGameCore.Models;
-
 public readonly record struct Move(int Row, int Col); // для удобства записи координат
-
